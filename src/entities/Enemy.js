@@ -26,7 +26,7 @@ export class Walker extends Phaser.Physics.Arcade.Sprite {
       if (!t) this.dir *= -1;
     }
     b.setVelocityX(this.dir * this.speed);
-    this.setFlipX(this.dir > 0);
+    this.setFlipX(this.dir < 0);
   }
 
   bop() {
@@ -61,7 +61,7 @@ export class Flyer extends Phaser.Physics.Arcade.Sprite {
     this.t += dt;
     const nx = this.x0 + Math.sin(this.t * 0.9) * this.range;
     this.setPosition(nx, this.y0 + Math.sin(this.t * 2.4) * 6);
-    this.setFlipX(nx > this.prevX);
+    this.setFlipX(nx < this.prevX);
     this.prevX = nx;
   }
 
