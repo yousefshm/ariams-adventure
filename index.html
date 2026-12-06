@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Ariam's Little Adventure</title>
+    <meta name="description" content="A cozy pixel-art platformer adventure, made with love." />
+    <meta name="theme-color" content="#2b1f63" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Ariam's Adventure" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="game"></div>
+
+    <div id="touch" aria-hidden="true">
+      <div id="movezone">
+        <button id="btn-left" class="pad" tabindex="-1" aria-label="Move left">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges"><path d="M10 2h2v2h-2zM8 4h2v2H8zM6 6h2v4H6zM8 10h2v2H8zM10 12h2v2h-2z" fill="#42305a"/><path d="M10 4h0" /></svg>
+        </button>
+        <button id="btn-right" class="pad" tabindex="-1" aria-label="Move right">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges"><path d="M4 2h2v2H4zM6 4h2v2H6zM8 6h2v4H8zM6 10h2v2H6zM4 12h2v2H4z" fill="#42305a"/></svg>
+        </button>
+      </div>
+      <button id="btn-jump" class="pad jump" tabindex="-1" aria-label="Jump">
+        <svg viewBox="0 0 16 16" shape-rendering="crispEdges"><path d="M7 3h2v2H7zM5 5h2v2H5zM9 5h2v2H9zM3 7h2v2H3zM11 7h2v2h-2zM7 7h2v6H7z" fill="#42305a"/></svg>
+      </button>
+    </div>
+
+    <div id="rotate">
+      <div class="rotate-card">
+        <div class="phone"></div>
+        <p>Please turn your device sideways</p>
+        <small>Ariam plays best in landscape</small>
+      </div>
+    </div>
+
+    <noscript>This game needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
